@@ -1,0 +1,96 @@
+{
+	"name": "hexpose.page.blocks.title",
+	"icon": "minecraft:grass_block",
+	"category": "hexcasting:scrying",
+	"advancement": "hexcasting:root",
+	"pages": [
+		{
+			"type": "hexcasting:pattern",
+			"op_id": "hexpose:is_block_air",
+			"anchor": "hexpose:is_block_air",
+			"input": "vector",
+			"output": "boolean",
+			"text": "hexpose.page.is_block_air.summary"
+		},
+		{
+			"type": "hexcasting:pattern",
+			"op_id": "hexpose:is_block_replaceable",
+			"anchor": "hexpose:is_block_replaceable",
+			"input": "vector",
+			"output": "boolean",
+			"text": "hexpose.page.is_block_replaceable.summary"
+		},
+		{
+			"type": "hexcasting:pattern",
+			"op_id": "hexpose:block_hardness",
+			"anchor": "hexpose:block_hardness",
+			"input": "block type",
+			"output": "number",
+			"text": "hexpose.page.block_hardness.summary"
+		},
+		{
+			"type": "hexcasting:pattern",
+			"op_id": "hexpose:block_blast_resistance",
+			"anchor": "hexpose:block_blast_resistance",
+			"input": "block type",
+			"output": "number",
+			"text": "hexpose.page.block_blast_resistance.summary"
+		},
+		{
+			"type": "hexcasting:pattern",
+			"op_id": "hexpose:blockstate_rotation",
+			"anchor": "hexpose:blockstate_rotation",
+			"input": "vector",
+			"output": "vector/null",
+			"text": "hexpose.page.blockstate_rotation.summary"
+		},
+		{
+			"type": "hexcasting:pattern",
+			"op_id": "hexpose:blockstate_crop",
+			"anchor": "hexpose:blockstate_crop",
+			"input": "vector",
+			"output": "number/null",
+			"text": "hexpose.page.blockstate_crop.summary"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "hexpose.page.get_blockstates.description"
+		},
+		{
+			"type": "hexcasting:pattern",
+			"op_id": "hexpose:block_slipperiness",
+			"anchor": "hexpose:block_slipperiness",
+			"input": "block type",
+			"output": "number",
+			"text": "hexpose.page.block_slipperiness.summary"
+		},
+		{
+			"type": "hexcasting:pattern",
+			"op_id": "hexpose:block_map_color",
+			"anchor": "hexpose:block_map_color",
+			"input": "block type",
+			"output": "vector",
+			"text": "hexpose.page.block_map_color.summary"
+		},
+		{
+			"type": "hexcasting:pattern",
+			"op_id": "hexpose:get_blockstates",
+			"anchor": "hexpose:get_blockstates",
+			"input": "vector",
+			"output": "list of strings",
+			"text": "hexpose.page.get_blockstates.summary"
+		},
+		{
+			"type": "hexcasting:pattern",
+			"op_id": "hexpose:query_blockstate",
+			"anchor": "hexpose:query_blockstate",
+			"input": "vector, string",
+			"output": "any",
+			"text": "hexpose.page.query_blockstate.summary"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "hexpose.page.query_blockstate.description"
+		}
+	]
+}

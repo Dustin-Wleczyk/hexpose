@@ -1,0 +1,172 @@
+{
+  "category": "hexcasting:scrying",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:grass_block"
+  },
+  "id": "hexcasting:scrying/hexpose_patterns/scrying/blocks",
+  "name": "hexpose.page.blocks.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:is_block_air",
+      "input": "guide.hexpose.patterns.scrying.blocks.0.input",
+      "op_id": "hexpose:is_block_air",
+      "output": "guide.hexpose.patterns.scrying.blocks.0.output",
+      "text": "guide.hexpose.patterns.scrying.blocks.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:is_block_replaceable",
+      "input": "guide.hexpose.patterns.scrying.blocks.1.input",
+      "op_id": "hexpose:is_block_replaceable",
+      "output": "guide.hexpose.patterns.scrying.blocks.1.output",
+      "text": "guide.hexpose.patterns.scrying.blocks.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:block_hardness",
+      "input": "guide.hexpose.patterns.scrying.blocks.2.input",
+      "op_id": "hexpose:block_hardness",
+      "output": "guide.hexpose.patterns.scrying.blocks.2.output",
+      "text": "guide.hexpose.patterns.scrying.blocks.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:block_blast_resistance",
+      "input": "guide.hexpose.patterns.scrying.blocks.3.input",
+      "op_id": "hexpose:block_blast_resistance",
+      "output": "guide.hexpose.patterns.scrying.blocks.3.output",
+      "text": "guide.hexpose.patterns.scrying.blocks.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:blockstate_rotation",
+      "input": "guide.hexpose.patterns.scrying.blocks.4.input",
+      "op_id": "hexpose:blockstate_rotation",
+      "output": "guide.hexpose.patterns.scrying.blocks.4.output",
+      "text": "guide.hexpose.patterns.scrying.blocks.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:blockstate_crop",
+      "input": "guide.hexpose.patterns.scrying.blocks.5.input",
+      "op_id": "hexpose:blockstate_crop",
+      "output": "guide.hexpose.patterns.scrying.blocks.5.output",
+      "text": "guide.hexpose.patterns.scrying.blocks.5.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_6",
+      "text": "guide.hexpose.patterns.scrying.blocks.6.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:block_slipperiness",
+      "input": "guide.hexpose.patterns.scrying.blocks.7.input",
+      "op_id": "hexpose:block_slipperiness",
+      "output": "guide.hexpose.patterns.scrying.blocks.7.output",
+      "text": "guide.hexpose.patterns.scrying.blocks.7.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:block_map_color",
+      "input": "guide.hexpose.patterns.scrying.blocks.8.input",
+      "op_id": "hexpose:block_map_color",
+      "output": "guide.hexpose.patterns.scrying.blocks.8.output",
+      "text": "guide.hexpose.patterns.scrying.blocks.8.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_blockstates",
+      "input": "guide.hexpose.patterns.scrying.blocks.9.input",
+      "op_id": "hexpose:get_blockstates",
+      "output": "guide.hexpose.patterns.scrying.blocks.9.output",
+      "text": "guide.hexpose.patterns.scrying.blocks.9.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:query_blockstate",
+      "input": "guide.hexpose.patterns.scrying.blocks.10.input",
+      "op_id": "hexpose:query_blockstate",
+      "output": "guide.hexpose.patterns.scrying.blocks.10.output",
+      "text": "guide.hexpose.patterns.scrying.blocks.10.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_11",
+      "text": "guide.hexpose.patterns.scrying.blocks.11.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 0,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

@@ -1,0 +1,6 @@
+plugins { id 'hex.acceptance' }
+version = '3.0.0+26.3.1'
+
+apply from: rootProject.file('gradle/production-provider-lock.gradle')
+
+apply from: rootProject.file('gradle/guide-overlay.gradle')

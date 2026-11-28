@@ -1,0 +1,17 @@
+{
+  "upstream": "https://github.com/miyucomics/hexpose.git",
+  "pinned_revision": "9f97e8482d369de3bd2f3e2ae4a803b071521f83",
+  "original_notice_files": {
+    "LICENSE": "ce9e02dfc935308fbf95a8caffae78e630f345c00fedd7c0a3ed3783bee8f5aa"
+  },
+  "target": {
+    "minecraft": "26.3",
+    "neoforge": "26.3.0.98",
+    "java": 25
+  },
+  "reference_rc3_jar": "hexpose-3.0.0+26.3.1.dev.sha256-d4a2a5283757.jar",
+  "reference_rc3_sha256": "d4a2a52837573d40e055a3908babc18987bc0cb10bbb6fd58387d8d702469f33",
+  "upstream_author_attribution": "Miyu (2026)",
+  "locked_input_manifest": "dependency-lock.json",
+  "additional_packaged_notices": []
+}

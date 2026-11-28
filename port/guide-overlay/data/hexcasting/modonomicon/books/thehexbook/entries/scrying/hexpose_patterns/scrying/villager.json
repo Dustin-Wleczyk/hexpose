@@ -1,0 +1,72 @@
+{
+  "category": "hexcasting:scrying",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:villager_spawn_egg"
+  },
+  "id": "hexcasting:scrying/hexpose_patterns/scrying/villager",
+  "name": "hexpose.page.villager.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:villager_level",
+      "input": "guide.hexpose.patterns.scrying.villager.0.input",
+      "op_id": "hexpose:villager_level",
+      "output": "guide.hexpose.patterns.scrying.villager.0.output",
+      "text": "guide.hexpose.patterns.scrying.villager.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:villager_profession",
+      "input": "guide.hexpose.patterns.scrying.villager.1.input",
+      "op_id": "hexpose:villager_profession",
+      "output": "guide.hexpose.patterns.scrying.villager.1.output",
+      "text": "guide.hexpose.patterns.scrying.villager.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:villager_type",
+      "input": "guide.hexpose.patterns.scrying.villager.2.input",
+      "op_id": "hexpose:villager_type",
+      "output": "guide.hexpose.patterns.scrying.villager.2.output",
+      "text": "guide.hexpose.patterns.scrying.villager.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:biome_to_villager",
+      "input": "guide.hexpose.patterns.scrying.villager.3.input",
+      "op_id": "hexpose:biome_to_villager",
+      "output": "guide.hexpose.patterns.scrying.villager.3.output",
+      "text": "guide.hexpose.patterns.scrying.villager.3.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 0,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

@@ -1,0 +1,85 @@
+{
+  "category": "hexcasting:scrying",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:glass_bottle"
+  },
+  "id": "hexcasting:scrying/hexpose_patterns/scrying/status_effects",
+  "name": "hexpose.page.status_effects.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_effects_entity",
+      "input": "guide.hexpose.patterns.scrying.status_effects.0.input",
+      "op_id": "hexpose:get_effects_entity",
+      "output": "guide.hexpose.patterns.scrying.status_effects.0.output",
+      "text": "guide.hexpose.patterns.scrying.status_effects.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_effects_item",
+      "input": "guide.hexpose.patterns.scrying.status_effects.1.input",
+      "op_id": "hexpose:get_effects_item",
+      "output": "guide.hexpose.patterns.scrying.status_effects.1.output",
+      "text": "guide.hexpose.patterns.scrying.status_effects.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_effect_category",
+      "input": "guide.hexpose.patterns.scrying.status_effects.2.input",
+      "op_id": "hexpose:get_effect_category",
+      "output": "guide.hexpose.patterns.scrying.status_effects.2.output",
+      "text": "guide.hexpose.patterns.scrying.status_effects.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_effect_amplifier",
+      "input": "guide.hexpose.patterns.scrying.status_effects.3.input",
+      "op_id": "hexpose:get_effect_amplifier",
+      "output": "guide.hexpose.patterns.scrying.status_effects.3.output",
+      "text": "guide.hexpose.patterns.scrying.status_effects.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_effect_duration",
+      "input": "guide.hexpose.patterns.scrying.status_effects.4.input",
+      "op_id": "hexpose:get_effect_duration",
+      "output": "guide.hexpose.patterns.scrying.status_effects.4.output",
+      "text": "guide.hexpose.patterns.scrying.status_effects.4.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 0,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

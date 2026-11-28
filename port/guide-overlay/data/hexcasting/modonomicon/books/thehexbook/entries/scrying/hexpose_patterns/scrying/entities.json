@@ -1,0 +1,345 @@
+{
+  "category": "hexcasting:scrying",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:egg"
+  },
+  "id": "hexcasting:scrying/hexpose_patterns/scrying/entities",
+  "name": "hexpose.page.entities.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:entity_width",
+      "input": "guide.hexpose.patterns.scrying.entities.0.input",
+      "op_id": "hexpose:entity_width",
+      "output": "guide.hexpose.patterns.scrying.entities.0.output",
+      "text": "guide.hexpose.patterns.scrying.entities.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:body_yaw",
+      "input": "guide.hexpose.patterns.scrying.entities.1.input",
+      "op_id": "hexpose:body_yaw",
+      "output": "guide.hexpose.patterns.scrying.entities.1.output",
+      "text": "guide.hexpose.patterns.scrying.entities.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:theodolite",
+      "input": "guide.hexpose.patterns.scrying.entities.2.input",
+      "op_id": "hexpose:theodolite",
+      "output": "guide.hexpose.patterns.scrying.entities.2.output",
+      "text": "guide.hexpose.patterns.scrying.entities.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:absorption_hearts",
+      "input": "guide.hexpose.patterns.scrying.entities.3.input",
+      "op_id": "hexpose:absorption_hearts",
+      "output": "guide.hexpose.patterns.scrying.entities.3.output",
+      "text": "guide.hexpose.patterns.scrying.entities.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_health",
+      "input": "guide.hexpose.patterns.scrying.entities.4.input",
+      "op_id": "hexpose:get_health",
+      "output": "guide.hexpose.patterns.scrying.entities.4.output",
+      "text": "guide.hexpose.patterns.scrying.entities.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_max_health",
+      "input": "guide.hexpose.patterns.scrying.entities.5.input",
+      "op_id": "hexpose:get_max_health",
+      "output": "guide.hexpose.patterns.scrying.entities.5.output",
+      "text": "guide.hexpose.patterns.scrying.entities.5.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_air",
+      "input": "guide.hexpose.patterns.scrying.entities.6.input",
+      "op_id": "hexpose:get_air",
+      "output": "guide.hexpose.patterns.scrying.entities.6.output",
+      "text": "guide.hexpose.patterns.scrying.entities.6.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_max_air",
+      "input": "guide.hexpose.patterns.scrying.entities.7.input",
+      "op_id": "hexpose:get_max_air",
+      "output": "guide.hexpose.patterns.scrying.entities.7.output",
+      "text": "guide.hexpose.patterns.scrying.entities.7.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:burning",
+      "input": "guide.hexpose.patterns.scrying.entities.8.input",
+      "op_id": "hexpose:burning",
+      "output": "guide.hexpose.patterns.scrying.entities.8.output",
+      "text": "guide.hexpose.patterns.scrying.entities.8.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:is_wet",
+      "input": "guide.hexpose.patterns.scrying.entities.9.input",
+      "op_id": "hexpose:is_wet",
+      "output": "guide.hexpose.patterns.scrying.entities.9.output",
+      "text": "guide.hexpose.patterns.scrying.entities.9.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:is_baby",
+      "input": "guide.hexpose.patterns.scrying.entities.10.input",
+      "op_id": "hexpose:is_baby",
+      "output": "guide.hexpose.patterns.scrying.entities.10.output",
+      "text": "guide.hexpose.patterns.scrying.entities.10.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:breedable",
+      "input": "guide.hexpose.patterns.scrying.entities.11.input",
+      "op_id": "hexpose:breedable",
+      "output": "guide.hexpose.patterns.scrying.entities.11.output",
+      "text": "guide.hexpose.patterns.scrying.entities.11.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:is_sleeping",
+      "input": "guide.hexpose.patterns.scrying.entities.12.input",
+      "op_id": "hexpose:is_sleeping",
+      "output": "guide.hexpose.patterns.scrying.entities.12.output",
+      "text": "guide.hexpose.patterns.scrying.entities.12.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:is_sprinting",
+      "input": "guide.hexpose.patterns.scrying.entities.13.input",
+      "op_id": "hexpose:is_sprinting",
+      "output": "guide.hexpose.patterns.scrying.entities.13.output",
+      "text": "guide.hexpose.patterns.scrying.entities.13.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:entity_vehicle",
+      "input": "guide.hexpose.patterns.scrying.entities.14.input",
+      "op_id": "hexpose:entity_vehicle",
+      "output": "guide.hexpose.patterns.scrying.entities.14.output",
+      "text": "guide.hexpose.patterns.scrying.entities.14.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:entity_passengers",
+      "input": "guide.hexpose.patterns.scrying.entities.15.input",
+      "op_id": "hexpose:entity_passengers",
+      "output": "guide.hexpose.patterns.scrying.entities.15.output",
+      "text": "guide.hexpose.patterns.scrying.entities.15.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:angry_at",
+      "input": "guide.hexpose.patterns.scrying.entities.16.input",
+      "op_id": "hexpose:angry_at",
+      "output": "guide.hexpose.patterns.scrying.entities.16.output",
+      "text": "guide.hexpose.patterns.scrying.entities.16.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:angry_time",
+      "input": "guide.hexpose.patterns.scrying.entities.17.input",
+      "op_id": "hexpose:angry_time",
+      "output": "guide.hexpose.patterns.scrying.entities.17.output",
+      "text": "guide.hexpose.patterns.scrying.entities.17.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:last_attacker",
+      "input": "guide.hexpose.patterns.scrying.entities.18.input",
+      "op_id": "hexpose:last_attacker",
+      "output": "guide.hexpose.patterns.scrying.entities.18.output",
+      "text": "guide.hexpose.patterns.scrying.entities.18.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:last_attacked",
+      "input": "guide.hexpose.patterns.scrying.entities.19.input",
+      "op_id": "hexpose:last_attacked",
+      "output": "guide.hexpose.patterns.scrying.entities.19.output",
+      "text": "guide.hexpose.patterns.scrying.entities.19.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:entity_name",
+      "input": "guide.hexpose.patterns.scrying.entities.20.input",
+      "op_id": "hexpose:entity_name",
+      "output": "guide.hexpose.patterns.scrying.entities.20.output",
+      "text": "guide.hexpose.patterns.scrying.entities.20.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:pet_owner",
+      "input": "guide.hexpose.patterns.scrying.entities.21.input",
+      "op_id": "hexpose:pet_owner",
+      "output": "guide.hexpose.patterns.scrying.entities.21.output",
+      "text": "guide.hexpose.patterns.scrying.entities.21.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:shooter",
+      "input": "guide.hexpose.patterns.scrying.entities.22.input",
+      "op_id": "hexpose:shooter",
+      "output": "guide.hexpose.patterns.scrying.entities.22.output",
+      "text": "guide.hexpose.patterns.scrying.entities.22.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:projectile_age",
+      "input": "guide.hexpose.patterns.scrying.entities.23.input",
+      "op_id": "hexpose:projectile_age",
+      "output": "guide.hexpose.patterns.scrying.entities.23.output",
+      "text": "guide.hexpose.patterns.scrying.entities.23.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:is_monster",
+      "input": "guide.hexpose.patterns.scrying.entities.24.input",
+      "op_id": "hexpose:is_monster",
+      "output": "guide.hexpose.patterns.scrying.entities.24.output",
+      "text": "guide.hexpose.patterns.scrying.entities.24.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 0,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

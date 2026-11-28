@@ -1,0 +1,85 @@
+{
+  "category": "hexcasting:scrying",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:suspicious_stew"
+  },
+  "id": "hexcasting:scrying/hexpose_patterns/scrying/misc",
+  "name": "hexpose.page.misc.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:cat_variant",
+      "input": "guide.hexpose.patterns.scrying.misc.0.input",
+      "op_id": "hexpose:cat_variant",
+      "output": "guide.hexpose.patterns.scrying.misc.0.output",
+      "text": "guide.hexpose.patterns.scrying.misc.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:creeper_fuse",
+      "input": "guide.hexpose.patterns.scrying.misc.1.input",
+      "op_id": "hexpose:creeper_fuse",
+      "output": "guide.hexpose.patterns.scrying.misc.1.output",
+      "text": "guide.hexpose.patterns.scrying.misc.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_item_frame_rotation",
+      "input": "guide.hexpose.patterns.scrying.misc.2.input",
+      "op_id": "hexpose:get_item_frame_rotation",
+      "output": "guide.hexpose.patterns.scrying.misc.2.output",
+      "text": "guide.hexpose.patterns.scrying.misc.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:set_item_frame_rotation",
+      "input": "guide.hexpose.patterns.scrying.misc.3.input",
+      "op_id": "hexpose:set_item_frame_rotation",
+      "output": "",
+      "text": "guide.hexpose.patterns.scrying.misc.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:painting_variant",
+      "input": "guide.hexpose.patterns.scrying.misc.4.input",
+      "op_id": "hexpose:painting_variant",
+      "output": "guide.hexpose.patterns.scrying.misc.4.output",
+      "text": "guide.hexpose.patterns.scrying.misc.4.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 0,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

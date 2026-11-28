@@ -1,0 +1,16 @@
+{
+  "category": "hexcasting:patterns",
+  "category_to_open": "hexcasting:scrying",
+  "condition": {
+    "type": "modonomicon:none"
+  },
+  "icon": {
+    "id": "minecraft:spyglass"
+  },
+  "id": "hexcasting:patterns/category_scrying",
+  "name": "hexpose.category.scrying",
+  "sort_number": 0,
+  "type": "modonomicon:category_link",
+  "x": 0,
+  "y": 0
+}

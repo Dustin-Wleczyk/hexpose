@@ -1,0 +1,187 @@
+{
+  "category": "hexcasting:scrying",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:compass"
+  },
+  "id": "hexcasting:scrying/hexpose_patterns/scrying/world",
+  "name": "hexpose.page.world.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_light",
+      "input": "guide.hexpose.patterns.scrying.world.0.input",
+      "op_id": "hexpose:get_light",
+      "output": "guide.hexpose.patterns.scrying.world.0.output",
+      "text": "guide.hexpose.patterns.scrying.world.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_weather",
+      "input": "",
+      "op_id": "hexpose:get_weather",
+      "output": "guide.hexpose.patterns.scrying.world.1.output",
+      "text": "guide.hexpose.patterns.scrying.world.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_power",
+      "input": "guide.hexpose.patterns.scrying.world.2.input",
+      "op_id": "hexpose:get_power",
+      "output": "guide.hexpose.patterns.scrying.world.2.output",
+      "text": "guide.hexpose.patterns.scrying.world.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_comparator",
+      "input": "guide.hexpose.patterns.scrying.world.3.input",
+      "op_id": "hexpose:get_comparator",
+      "output": "guide.hexpose.patterns.scrying.world.3.output",
+      "text": "guide.hexpose.patterns.scrying.world.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_day",
+      "input": "",
+      "op_id": "hexpose:get_day",
+      "output": "guide.hexpose.patterns.scrying.world.4.output",
+      "text": "guide.hexpose.patterns.scrying.world.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_time",
+      "input": "",
+      "op_id": "hexpose:get_time",
+      "output": "guide.hexpose.patterns.scrying.world.5.output",
+      "text": "guide.hexpose.patterns.scrying.world.5.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_biome",
+      "input": "guide.hexpose.patterns.scrying.world.6.input",
+      "op_id": "hexpose:get_biome",
+      "output": "guide.hexpose.patterns.scrying.world.6.output",
+      "text": "guide.hexpose.patterns.scrying.world.6.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_dimension",
+      "input": "",
+      "op_id": "hexpose:get_dimension",
+      "output": "guide.hexpose.patterns.scrying.world.7.output",
+      "text": "guide.hexpose.patterns.scrying.world.7.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_moon",
+      "input": "",
+      "op_id": "hexpose:get_moon",
+      "output": "guide.hexpose.patterns.scrying.world.8.output",
+      "text": "guide.hexpose.patterns.scrying.world.8.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_slime",
+      "input": "guide.hexpose.patterns.scrying.world.9.input",
+      "op_id": "hexpose:get_slime",
+      "output": "guide.hexpose.patterns.scrying.world.9.output",
+      "text": "guide.hexpose.patterns.scrying.world.9.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_chunk_loaded",
+      "input": "guide.hexpose.patterns.scrying.world.10.input",
+      "op_id": "hexpose:get_chunk_loaded",
+      "output": "guide.hexpose.patterns.scrying.world.10.output",
+      "text": "guide.hexpose.patterns.scrying.world.10.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_11",
+      "text": "guide.hexpose.patterns.scrying.world.11.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_einstein",
+      "input": "",
+      "op_id": "hexpose:get_einstein",
+      "output": "guide.hexpose.patterns.scrying.world.12.output",
+      "text": "guide.hexpose.patterns.scrying.world.12.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 0,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

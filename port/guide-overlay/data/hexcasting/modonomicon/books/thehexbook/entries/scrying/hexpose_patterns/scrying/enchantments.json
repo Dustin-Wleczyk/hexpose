@@ -1,0 +1,124 @@
+{
+  "category": "hexcasting:scrying",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:enchanted_book"
+  },
+  "id": "hexcasting:scrying/hexpose_patterns/scrying/enchantments",
+  "name": "hexpose.page.enchantments.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_enchantments",
+      "input": "guide.hexpose.patterns.scrying.enchantments.0.input",
+      "op_id": "hexpose:get_enchantments",
+      "output": "guide.hexpose.patterns.scrying.enchantments.0.output",
+      "text": "guide.hexpose.patterns.scrying.enchantments.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_enchantment_strength",
+      "input": "guide.hexpose.patterns.scrying.enchantments.1.input",
+      "op_id": "hexpose:get_enchantment_strength",
+      "output": "guide.hexpose.patterns.scrying.enchantments.1.output",
+      "text": "guide.hexpose.patterns.scrying.enchantments.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:enchantment_weight",
+      "input": "guide.hexpose.patterns.scrying.enchantments.2.input",
+      "op_id": "hexpose:enchantment_weight",
+      "output": "guide.hexpose.patterns.scrying.enchantments.2.output",
+      "text": "guide.hexpose.patterns.scrying.enchantments.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:enchantment_compatibility",
+      "input": "guide.hexpose.patterns.scrying.enchantments.3.input",
+      "op_id": "hexpose:enchantment_compatibility",
+      "output": "guide.hexpose.patterns.scrying.enchantments.3.output",
+      "text": "guide.hexpose.patterns.scrying.enchantments.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:enchantment_min_level",
+      "input": "guide.hexpose.patterns.scrying.enchantments.4.input",
+      "op_id": "hexpose:enchantment_min_level",
+      "output": "guide.hexpose.patterns.scrying.enchantments.4.output",
+      "text": "guide.hexpose.patterns.scrying.enchantments.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:enchantment_max_level",
+      "input": "guide.hexpose.patterns.scrying.enchantments.5.input",
+      "op_id": "hexpose:enchantment_max_level",
+      "output": "guide.hexpose.patterns.scrying.enchantments.5.output",
+      "text": "guide.hexpose.patterns.scrying.enchantments.5.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:is_enchantment_cursed",
+      "input": "guide.hexpose.patterns.scrying.enchantments.6.input",
+      "op_id": "hexpose:is_enchantment_cursed",
+      "output": "guide.hexpose.patterns.scrying.enchantments.6.output",
+      "text": "guide.hexpose.patterns.scrying.enchantments.6.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:is_enchantment_treasure",
+      "input": "guide.hexpose.patterns.scrying.enchantments.7.input",
+      "op_id": "hexpose:is_enchantment_treasure",
+      "output": "guide.hexpose.patterns.scrying.enchantments.7.output",
+      "text": "guide.hexpose.patterns.scrying.enchantments.7.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 0,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

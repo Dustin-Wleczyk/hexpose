@@ -1,0 +1,57 @@
+{
+  "category": "hexcasting:patterns",
+  "condition": {
+    "advancement": "hexcasting:enlightenment",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:golden_sword"
+  },
+  "id": "hexcasting:patterns/hexpose_enlightened_patterns",
+  "name": "hexpose.page.enlightened_patterns.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexpose.patterns.enlightened_patterns.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:is_enlightened",
+      "input": "guide.hexpose.patterns.enlightened_patterns.1.input",
+      "op_id": "hexpose:is_enlightened",
+      "output": "guide.hexpose.patterns.enlightened_patterns.1.output",
+      "text": "guide.hexpose.patterns.enlightened_patterns.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:is_brainswept",
+      "input": "guide.hexpose.patterns.enlightened_patterns.2.input",
+      "op_id": "hexpose:is_brainswept",
+      "output": "guide.hexpose.patterns.enlightened_patterns.2.output",
+      "text": "guide.hexpose.patterns.enlightened_patterns.2.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 0,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

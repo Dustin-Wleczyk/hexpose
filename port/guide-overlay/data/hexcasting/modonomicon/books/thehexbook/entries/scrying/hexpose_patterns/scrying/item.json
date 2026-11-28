@@ -1,0 +1,315 @@
+{
+  "category": "hexcasting:scrying",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:glow_berries"
+  },
+  "id": "hexcasting:scrying/hexpose_patterns/scrying/item",
+  "name": "hexpose.page.item.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexpose.patterns.scrying.item.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.hexpose.patterns.scrying.item.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_stack",
+      "input": "guide.hexpose.patterns.scrying.item.2.input",
+      "op_id": "hexpose:get_stack",
+      "output": "guide.hexpose.patterns.scrying.item.2.output",
+      "text": "guide.hexpose.patterns.scrying.item.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:create_stack",
+      "input": "guide.hexpose.patterns.scrying.item.3.input",
+      "op_id": "hexpose:create_stack",
+      "output": "guide.hexpose.patterns.scrying.item.3.output",
+      "text": "guide.hexpose.patterns.scrying.item.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_mainhand",
+      "input": "guide.hexpose.patterns.scrying.item.4.input",
+      "op_id": "hexpose:get_mainhand",
+      "output": "guide.hexpose.patterns.scrying.item.4.output",
+      "text": "guide.hexpose.patterns.scrying.item.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_offhand",
+      "input": "guide.hexpose.patterns.scrying.item.5.input",
+      "op_id": "hexpose:get_offhand",
+      "output": "guide.hexpose.patterns.scrying.item.5.output",
+      "text": "guide.hexpose.patterns.scrying.item.5.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_inventory",
+      "input": "guide.hexpose.patterns.scrying.item.6.input",
+      "op_id": "hexpose:get_inventory",
+      "output": "guide.hexpose.patterns.scrying.item.6.output",
+      "text": "guide.hexpose.patterns.scrying.item.6.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_block_inventory",
+      "input": "guide.hexpose.patterns.scrying.item.7.input",
+      "op_id": "hexpose:get_block_inventory",
+      "output": "guide.hexpose.patterns.scrying.item.7.output",
+      "text": "guide.hexpose.patterns.scrying.item.7.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_armor",
+      "input": "guide.hexpose.patterns.scrying.item.8.input",
+      "op_id": "hexpose:get_armor",
+      "output": "guide.hexpose.patterns.scrying.item.8.output",
+      "text": "guide.hexpose.patterns.scrying.item.8.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_ender_chest",
+      "input": "",
+      "op_id": "hexpose:get_ender_chest",
+      "output": "guide.hexpose.patterns.scrying.item.9.output",
+      "text": "guide.hexpose.patterns.scrying.item.9.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:count_stack",
+      "input": "guide.hexpose.patterns.scrying.item.10.input",
+      "op_id": "hexpose:count_stack",
+      "output": "guide.hexpose.patterns.scrying.item.10.output",
+      "text": "guide.hexpose.patterns.scrying.item.10.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:count_max_stack",
+      "input": "guide.hexpose.patterns.scrying.item.11.input",
+      "op_id": "hexpose:count_max_stack",
+      "output": "guide.hexpose.patterns.scrying.item.11.output",
+      "text": "guide.hexpose.patterns.scrying.item.11.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:damage_stack",
+      "input": "guide.hexpose.patterns.scrying.item.12.input",
+      "op_id": "hexpose:damage_stack",
+      "output": "guide.hexpose.patterns.scrying.item.12.output",
+      "text": "guide.hexpose.patterns.scrying.item.12.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:damage_max_stack",
+      "input": "guide.hexpose.patterns.scrying.item.13.input",
+      "op_id": "hexpose:damage_max_stack",
+      "output": "guide.hexpose.patterns.scrying.item.13.output",
+      "text": "guide.hexpose.patterns.scrying.item.13.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexcasting:readable/entity",
+      "input": "guide.hexpose.patterns.scrying.item.14.input",
+      "op_id": "hexcasting:readable/entity",
+      "output": "guide.hexpose.patterns.scrying.item.14.output",
+      "text": "guide.hexpose.patterns.scrying.item.14.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexcasting:read/entity",
+      "input": "guide.hexpose.patterns.scrying.item.15.input",
+      "op_id": "hexcasting:read/entity",
+      "output": "guide.hexpose.patterns.scrying.item.15.output",
+      "text": "guide.hexpose.patterns.scrying.item.15.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:item_name",
+      "input": "guide.hexpose.patterns.scrying.item.16.input",
+      "op_id": "hexpose:item_name",
+      "output": "guide.hexpose.patterns.scrying.item.16.output",
+      "text": "guide.hexpose.patterns.scrying.item.16.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:item_lore",
+      "input": "guide.hexpose.patterns.scrying.item.17.input",
+      "op_id": "hexpose:item_lore",
+      "output": "guide.hexpose.patterns.scrying.item.17.output",
+      "text": "guide.hexpose.patterns.scrying.item.17.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:item_variant",
+      "input": "guide.hexpose.patterns.scrying.item.18.input",
+      "op_id": "hexpose:item_variant",
+      "output": "guide.hexpose.patterns.scrying.item.18.output",
+      "text": "guide.hexpose.patterns.scrying.item.18.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:item_variant_max",
+      "input": "guide.hexpose.patterns.scrying.item.19.input",
+      "op_id": "hexpose:item_variant_max",
+      "output": "guide.hexpose.patterns.scrying.item.19.output",
+      "text": "guide.hexpose.patterns.scrying.item.19.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:read_book",
+      "input": "guide.hexpose.patterns.scrying.item.20.input",
+      "op_id": "hexpose:read_book",
+      "output": "guide.hexpose.patterns.scrying.item.20.output",
+      "text": "guide.hexpose.patterns.scrying.item.20.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:book_sources",
+      "input": "guide.hexpose.patterns.scrying.item.21.input",
+      "op_id": "hexpose:book_sources",
+      "output": "guide.hexpose.patterns.scrying.item.21.output",
+      "text": "guide.hexpose.patterns.scrying.item.21.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:item_rarity",
+      "input": "guide.hexpose.patterns.scrying.item.22.input",
+      "op_id": "hexpose:item_rarity",
+      "output": "guide.hexpose.patterns.scrying.item.22.output",
+      "text": "guide.hexpose.patterns.scrying.item.22.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 0,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

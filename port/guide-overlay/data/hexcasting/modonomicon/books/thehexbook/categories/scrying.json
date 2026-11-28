@@ -1,0 +1,12 @@
+{
+  "condition": {
+    "type": "modonomicon:none"
+  },
+  "description": "guide.hexpose.scrying.0.category_description",
+  "display_mode": "index",
+  "icon": {
+    "id": "minecraft:spyglass"
+  },
+  "name": "hexpose.category.scrying",
+  "sort_number": 0
+}

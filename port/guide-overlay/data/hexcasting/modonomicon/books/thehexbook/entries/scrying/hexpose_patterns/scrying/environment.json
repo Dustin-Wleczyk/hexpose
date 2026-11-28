@@ -1,0 +1,96 @@
+{
+  "category": "hexcasting:scrying",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "hexcasting:staff/mangrove"
+  },
+  "id": "hexcasting:scrying/hexpose_patterns/scrying/environment",
+  "name": "hexpose.page.environment.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexpose.patterns.scrying.environment.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:env_ambit",
+      "input": "guide.hexpose.patterns.scrying.environment.1.input",
+      "op_id": "hexpose:env_ambit",
+      "output": "guide.hexpose.patterns.scrying.environment.1.output",
+      "text": "guide.hexpose.patterns.scrying.environment.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:env_staff",
+      "input": "",
+      "op_id": "hexpose:env_staff",
+      "output": "guide.hexpose.patterns.scrying.environment.2.output",
+      "text": "guide.hexpose.patterns.scrying.environment.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:env_offhand",
+      "input": "",
+      "op_id": "hexpose:env_offhand",
+      "output": "guide.hexpose.patterns.scrying.environment.3.output",
+      "text": "guide.hexpose.patterns.scrying.environment.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:env_packaged_hex",
+      "input": "",
+      "op_id": "hexpose:env_packaged_hex",
+      "output": "guide.hexpose.patterns.scrying.environment.4.output",
+      "text": "guide.hexpose.patterns.scrying.environment.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:env_circle",
+      "input": "",
+      "op_id": "hexpose:env_circle",
+      "output": "guide.hexpose.patterns.scrying.environment.5.output",
+      "text": "guide.hexpose.patterns.scrying.environment.5.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 0,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

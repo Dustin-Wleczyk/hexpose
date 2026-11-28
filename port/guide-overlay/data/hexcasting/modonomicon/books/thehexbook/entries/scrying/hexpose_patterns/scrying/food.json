@@ -1,0 +1,111 @@
+{
+  "category": "hexcasting:scrying",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:apple"
+  },
+  "id": "hexcasting:scrying/hexpose_patterns/scrying/food",
+  "name": "hexpose.page.food.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_player_hunger",
+      "input": "guide.hexpose.patterns.scrying.food.0.input",
+      "op_id": "hexpose:get_player_hunger",
+      "output": "guide.hexpose.patterns.scrying.food.0.output",
+      "text": "guide.hexpose.patterns.scrying.food.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_player_saturation",
+      "input": "guide.hexpose.patterns.scrying.food.1.input",
+      "op_id": "hexpose:get_player_saturation",
+      "output": "guide.hexpose.patterns.scrying.food.1.output",
+      "text": "guide.hexpose.patterns.scrying.food.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_hunger",
+      "input": "guide.hexpose.patterns.scrying.food.2.input",
+      "op_id": "hexpose:get_hunger",
+      "output": "guide.hexpose.patterns.scrying.food.2.output",
+      "text": "guide.hexpose.patterns.scrying.food.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:get_saturation",
+      "input": "guide.hexpose.patterns.scrying.food.3.input",
+      "op_id": "hexpose:get_saturation",
+      "output": "guide.hexpose.patterns.scrying.food.3.output",
+      "text": "guide.hexpose.patterns.scrying.food.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:is_meat",
+      "input": "guide.hexpose.patterns.scrying.food.4.input",
+      "op_id": "hexpose:is_meat",
+      "output": "guide.hexpose.patterns.scrying.food.4.output",
+      "text": "guide.hexpose.patterns.scrying.food.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:is_snack",
+      "input": "guide.hexpose.patterns.scrying.food.5.input",
+      "op_id": "hexpose:is_snack",
+      "output": "guide.hexpose.patterns.scrying.food.5.output",
+      "text": "guide.hexpose.patterns.scrying.food.5.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:edible",
+      "input": "guide.hexpose.patterns.scrying.food.6.input",
+      "op_id": "hexpose:edible",
+      "output": "guide.hexpose.patterns.scrying.food.6.output",
+      "text": "guide.hexpose.patterns.scrying.food.6.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 0,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

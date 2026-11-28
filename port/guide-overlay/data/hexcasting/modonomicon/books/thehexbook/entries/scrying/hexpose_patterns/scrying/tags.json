@@ -1,0 +1,70 @@
+{
+  "category": "hexcasting:scrying",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:name_tag"
+  },
+  "id": "hexcasting:scrying/hexpose_patterns/scrying/tags",
+  "name": "hexpose.page.tags.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexpose.patterns.scrying.tags.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:entity_tags",
+      "input": "guide.hexpose.patterns.scrying.tags.1.input",
+      "op_id": "hexpose:entity_tags",
+      "output": "guide.hexpose.patterns.scrying.tags.1.output",
+      "text": "guide.hexpose.patterns.scrying.tags.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:block_tags",
+      "input": "guide.hexpose.patterns.scrying.tags.2.input",
+      "op_id": "hexpose:block_tags",
+      "output": "guide.hexpose.patterns.scrying.tags.2.output",
+      "text": "guide.hexpose.patterns.scrying.tags.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexpose:item_tags",
+      "input": "guide.hexpose.patterns.scrying.tags.3.input",
+      "op_id": "hexpose:item_tags",
+      "output": "guide.hexpose.patterns.scrying.tags.3.output",
+      "text": "guide.hexpose.patterns.scrying.tags.3.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 0,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}
