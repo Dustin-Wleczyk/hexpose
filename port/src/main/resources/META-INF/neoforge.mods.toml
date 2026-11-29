@@ -12,7 +12,7 @@ description="Hex Casting world introspection and styled display patterns."
 [[dependencies.hexpose]]
 modId="neoforge"
 type="required"
-versionRange="[26.3.0.98]"
+versionRange="[26.3.0.98,26.3.0.102]"
 ordering="NONE"
 side="BOTH"
 
