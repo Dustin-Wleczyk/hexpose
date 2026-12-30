@@ -1,12 +1,10 @@
 package miyucomics.hexpose.mixin;
 
-import at.petrak.hexcasting.api.addldata.ADIotaHolder;
-import at.petrak.hexcasting.api.casting.castables.ConstMediaAction;
+import at.petrak.hexcasting.api.HexAPI;
 import at.petrak.hexcasting.api.casting.eval.CastingEnvironment;
 import at.petrak.hexcasting.api.casting.iota.BooleanIota;
 import at.petrak.hexcasting.api.casting.iota.Iota;
 import at.petrak.hexcasting.common.casting.actions.rw.OpTheCoolerReadable;
-import at.petrak.hexcasting.xplat.IXplatAbstractions;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
@@ -16,12 +14,13 @@ import ram.talia.moreiotas.api.casting.iota.ItemStackIota;
 import java.util.List;
 
 @Mixin(OpTheCoolerReadable.class)
-public abstract class OpTheCoolerReadableMixin implements ConstMediaAction {
+abstract class OpTheCoolerReadableMixin {
     @Inject(method = "execute", at = @At("HEAD"), cancellable = true, remap = false)
-    private void readFromItemStack(List<? extends Iota> args, CastingEnvironment env, CallbackInfoReturnable<List<Iota>> cir) {
-        if (args.get(0) instanceof ItemStackIota stack) {
-            ADIotaHolder holder = IXplatAbstractions.INSTANCE.findDataHolder(stack.getItemStack());
-            cir.setReturnValue(List.of(new BooleanIota(holder != null)));
+    private void hexpose$readableStack(List<? extends Iota> args, CastingEnvironment env,
+                                      CallbackInfoReturnable<List<Iota>> callback) {
+        if (args.getFirst() instanceof ItemStackIota stack) {
+            boolean readable = HexAPI.instance().findIotaHolder(stack.getItemStack()) != null;
+            callback.setReturnValue(List.of(new BooleanIota(readable)));
         }
     }
 }
